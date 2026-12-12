@@ -22,6 +22,8 @@ public class MainManager : MonoBehaviour
     // MIGRATED: InputAction replaces Input.GetKeyDown(KeyCode.Space)
     private InputAction m_LaunchAction;
 
+    public static object Instance { get; internal set; }
+
     // MIGRATED: bind the Space key as a button action
     void Awake()
     {
